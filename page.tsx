@@ -84,12 +84,13 @@ const projects = [
     tags: ["Python", "Machine Learning", "Forecasting"],
   },
   {
-    name: "Sortify",
+    name: "Lymelo",
     category: "Software",
-    type: "PERSONAL PROJECT · SPOTIFY",
+    type: "PERSONAL PROJECT · MUSIC",
     description:
-      "A playlist organization tool that filters Spotify tracks by musical attributes such as tempo, loudness, valence, energy, danceability, and popularity.",
-    tags: ["Spotify", "Data", "Development"],
+      "A web app that scores how well friends' music tastes match and turns shared songs into playlists, with group plans and chats, push notifications, and an 18+ dating feature.",
+    url: "https://lymelo.com",
+    tags: ["Spotify", "Last.fm", "YouTube", "Supabase", "Vercel"],
   },
 ];
 
@@ -111,7 +112,7 @@ const experience = [
   {
     role: "Community / Partnerships / Social Media Manager & Full-Stack Developer",
     company: "Political Pump",
-    date: "Mar 2025 — Present",
+    date: "Mar 2025 — Sep 2026",
     summary:
       "Support community channels, partnerships, events, and development initiatives.",
     details: [
@@ -135,7 +136,7 @@ const experience = [
     skills: ["Solidity", "Avalanche", "Solana", "Polygon", "Mentoring"],
   },
   {
-    role: "AI / ML Intern · Research & Development",
+    role: "AI/ML Research and Development Intern",
     company: "CGI Philippines, Inc.",
     date: "Jan 2024 — Jul 2024",
     summary:
